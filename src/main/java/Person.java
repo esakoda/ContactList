@@ -22,6 +22,6 @@ public class Person {
     }
 
     public String toString(){
-        return this.firstName + this.lastName + " - #" + this.phoneNumber;
+        return this.firstName + " " + this.lastName + " - #" + this.phoneNumber;
     }
 }

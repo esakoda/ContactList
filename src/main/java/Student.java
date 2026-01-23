@@ -11,6 +11,6 @@ public class Student extends Person{
     }
 
     public String toString(){
-        return super.toString() + "Grade: " + this.grade;
+        return super.toString() + " Grade: " + this.grade;
     }
 }
